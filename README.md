@@ -168,7 +168,7 @@ To roll back, prepare and review a new revert commit on `main`, then push it. Do
 
 `https://www.cotex-china.com/tools/double/` serves the static document tool from
 `~/cotex-china/cotex-pi-tool` (`SophonTec/pi-tool`, source commit
-`96456d9e3df4c9eb9c635e11f0be7663d9c435e6`).
+`2a11131e73a3b996647b26b67f0aee155ca00cb8`).
 
 The deployed subtree contains password-encrypted HTML and generic third-party
 `lib/` dependencies. First-party JS, CSS, company configuration, logos and stamps

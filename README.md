@@ -179,6 +179,11 @@ previews run inside the unlocked page. Refreshing or reopening asks for the
 password again. No password or unlock state is stored in cookies/browser storage.
 Other website paths are unchanged.
 
+The 2026-12-19 update improves scanned bill-of-lading extraction with word positions,
+numeric bill numbers, container/seal recognition and port columns. OCR processes PDF
+pages sequentially, limits image dimensions and releases page resources after use.
+Password access, admin launch shortcuts and output archiving remain enabled.
+
 The 2026-11-11 update includes merged quantity headers, unlabeled/missing totals,
 missing invoice/date checks, default-term review warnings and cargo nature in
 PDF/Excel. Parsing samples stop at the footer and ignore wrapped descriptions;
